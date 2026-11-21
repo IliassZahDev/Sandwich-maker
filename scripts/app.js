@@ -1,3 +1,5 @@
+// Generate the inventory
+
 const inventory = document.querySelector(".ingredients-list")
 
 ingredients.data.forEach(ingredient => {
@@ -7,3 +9,6 @@ ingredients.data.forEach(ingredient => {
     ${ingredient.componentHTML}
   `
 });
+
+// Render Sandwitch in the table and the result section
+sandwich.render()

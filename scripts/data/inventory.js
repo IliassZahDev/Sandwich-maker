@@ -39,5 +39,13 @@ const ingredients = {
     componentHTML: `<div class="ingr-container">
       <div class="ingr-article poulet" draggable="true">poulet</div>
     </div>`
-  } ]
+  } ],
+
+  getIngredientByName(name) {
+    let correspondingIngredient = null
+    this.data.forEach(ingredient => {
+      if (ingredient.name == name) correspondingIngredient = ingredient
+    })
+    return correspondingIngredient
+  }
 }
