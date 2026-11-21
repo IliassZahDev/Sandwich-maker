@@ -3,13 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  
   <link rel="stylesheet" href="style/general.css">
   <link rel="stylesheet" href="style/header.css">
   <link rel="stylesheet" href="style/sidebare.css">
   <link rel="stylesheet" href="style/table.css">
   <link rel="stylesheet" href="style/result.css">
   <link rel="stylesheet" href="style/footer.css">
-  <script src="app.js" defer></script>
+
+  <script src="scripts/utils.js"></script>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js" defer></script>
+
   <title>Sandwich Maker</title>
 </head>
 <body>
@@ -30,29 +35,12 @@
     Construit ton sandwich à partir des ingrédients de l'inventaire, vous pouvez visualiser votre sandwitch finale avec le prix total en temps réel.
   </div>
 
-
   <main class="flex-item">
 
     <aside class="box ingrediants-section">
       <div class="head">inventaire</div>
       <div class="ingredients-list">
-
-        <p class="ingr-name">tomate</p>
-        <div class="price">0.9<span class="unit">dh</span></div>
-        <div class="ingr-container">
-          <div class="ingr-article tomate" draggable="true">tomate</div>
-        </div>
-        
-        <p class="ingr-name">oignon rouge</p>
-        <div class="price">1.95<span class="unit">dh</span></div>
-        <div class="ingr-container">
-          <div class="ingr-article oignon-rouge" draggable="true">oignon rouge</div>
-        </div>
-        <p class="ingr-name">cheddar</p>
-        <div class="price">0.75<span class="unit">dh</span></div>
-        <div class="ingr-container">
-          <div class="ingr-article cheddar" draggable="true">cheddar</div>
-        </div>
+        <!-- renders from js -->
       </div>
     </aside>
 
