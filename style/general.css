@@ -123,7 +123,13 @@ ul{
 
   padding: .3em .6em;
 
-  cursor: move;
-
   width: min(100%, 300px);
+}
+
+.ingr-article[draggable = "true"]{
+  cursor: move;
+}
+
+.ingr-article.dragged {
+  opacity: .5;
 }
